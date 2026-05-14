@@ -1,0 +1,14 @@
+[
+  { "id": "1", "raca": "Labrador Retriever", "origem": "Canadá", "peso": "25 - 36 kg", "altura": "55 - 62 cm" },
+  { "id": "2", "raca": "Pastor Alemão", "origem": "Alemanha", "peso": "22 - 40 kg", "altura": "55 - 65 cm" },
+  { "id": "3", "raca": "Bulldog Inglês", "origem": "Inglaterra", "peso": "18 - 25 kg", "altura": "31 - 40 cm" },
+  { "id": "4", "raca": "Poodle", "origem": "França", "peso": "18 - 32 kg", "altura": "45 - 60 cm" },
+  { "id": "5", "raca": "Husky Siberiano", "origem": "Rússia", "peso": "16 - 27 kg", "altura": "51 - 60 cm" },
+  { "id": "6", "raca": "Golden Retriever", "origem": "Escócia", "peso": "25 - 34 kg", "altura": "51 - 61 cm" },
+  { "id": "7", "raca": "Rottweiler", "origem": "Alemanha", "peso": "35 - 60 kg", "altura": "56 - 69 cm" },
+  { "id": "8", "raca": "Beagle", "origem": "Inglaterra", "peso": "8 - 14 kg", "altura": "33 - 41 cm" },
+  { "id": "9", "raca": "Dachshund", "origem": "Alemanha", "peso": "7 - 15 kg", "altura": "20 - 27 cm" },
+  { "id": "10", "raca": "Dálmata", "origem": "Croácia", "peso": "23 - 32 kg", "altura": "48 - 61 cm" },
+  { "id": "11", "raca": "Chow Chow", "origem": "China", "peso": "20 - 32 kg", "altura": "46 - 56 cm" },
+  { "id": "12", "raca": "Akita", "origem": "Japão", "peso": "32 - 59 kg", "altura": "58 - 70 cm" }
+]
